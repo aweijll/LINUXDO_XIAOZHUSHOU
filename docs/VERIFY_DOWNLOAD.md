@@ -10,7 +10,97 @@
 
 当前仓库只提供官方 APK、文档和版本记录，不在 Git 历史中提交 APK 源文件。
 
-## 当前版本：0.32.198
+## 当前版本：0.32.199
+
+发布日期：2026-11-30
+
+本次更新：
+
+1. 简化大肥鱼人格设置：创建多张人格卡，选择一张供所有聊天模型统一使用，切换模型不再改变人格。
+2. 修复人格设定与助手默认提示冲突，优化多轮工具调用时的人格传递，保留已有的人格卡片。
+3. 优化模型选择显示：已选聊天模型和生图模型使用红色加粗文字，选择状态更清楚。
+4. 新增手动添加模型：在站点模型配置中填写模型 ID，复用令牌管理已保存的 API 地址与 Key，无需先拉取模型列表，继续使用现有测试、协议选择和聊天流程。
+
+- 文件：[`LINUXDO_XIAOZHUSHOU-v0.32.199.apk`](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.199/LINUXDO_XIAOZHUSHOU-v0.32.199.apk)
+
+- versionCode：`345`
+
+- 大小：`104,342,148 bytes`（约 `99.51 MiB`）
+
+- APK SHA-256：`e21852545eec33431e4cf3f84668dee6f687283bcec02b9319aca9e04bf900c3`
+
+- 签名方案：V2＋V3 验签通过，沿用原证书
+
+- 签名证书 SHA-256：`0719efd57fa6103351bbf645ee57d685be0fd7f4265d17f0ee608c3e1c12f07d`
+
+- 包名：`com.jxbp.aihub`
+
+- 架构：仅 `arm64-v8a`，32 个原生库通过 16 KiB 对齐检查
+
+- 系统要求：Android 8.0（API 26）及以上
+
+- Android 单元测试：3619 项，失败 0、错误 0、跳过 0；Lint 错误 0、致命错误 0、警告 382、提示 22。
+
+- 人格验证范围：本轮回归覆盖全局人格选择、旧模型人格卡片保留与迁移、保存失败/冲突处理，以及多轮工具调用中的人格与系统上下文传递。全部自动化测试通过后才生成本页。
+
+- 聊天与资源：本轮运行完整 Android 单元测试与 Lint；验证仍覆盖既有工具调用、动态资源与播放边界。模拟服务契约不能代替商业模型完整对话或资源连续实播。
+
+- 实时联网与商业模型：本轮未执行生产联网抽样或商业模型端到端对话，不将旧版本结果计入本轮验收。人格最终表现仍受所选模型遵循指令的能力影响。
+
+- 设备与播放：本轮未完成正式 APK 设备、频道、音乐或影片实播验收；设备体验及登录后内容仍需实际验收。
+
+- 原生库与第三方归档：本轮检查正式 APK 的 ARM64 库及其与上一版的字节一致性；复用的 RTMP 对应源码归档重新核对成员、许可证、源码及内外 SHA-256。未将上一版构建或测试结果计作本轮重新运行。
+
+- IPTV 第三方许可：本版本同时提供 [RTMP 对应源码](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.199/corresponding-source-20261125.tar.gz) 与 [SHA-256 校验文件](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.199/corresponding-source-20261125.tar.gz.sha256)，包含 LGPL 组件的本地修补、完整许可和重建替换说明。
+
+本页记录对应 0.32.199。核验其他版本时，请使用该版本的大小、哈希和证书指纹。
+
+## Windows PowerShell
+
+```powershell
+
+Get-FileHash -LiteralPath '.\LINUXDO_XIAOZHUSHOU-v0.32.199.apk' -Algorithm SHA256
+
+```
+
+大小必须为 `104342148` 字节，SHA-256 必须完全一致。
+
+## Linux / macOS
+
+```bash
+
+sha256sum LINUXDO_XIAOZHUSHOU-v0.32.199.apk
+
+# 或
+
+shasum -a 256 LINUXDO_XIAOZHUSHOU-v0.32.199.apk
+
+```
+
+## 安装前检查
+
+以下任意一项不匹配，都不要安装：
+
+- 地址不是 `github.com/aweijll/LINUXDO_XIAOZHUSHOU`；
+
+- 文件名、版本号或大小不对；
+
+- SHA-256 不一致；
+
+- 签名证书不是本页记录的官方证书；
+
+- APK 来自聊天群、网盘、私聊链接或不明镜像。
+
+更新时直接覆盖安装，不要先卸载。卸载会删除 APP 私有数据。
+
+## 授权验收范围
+
+自 0.32.179 起隐藏内置 LinuxDo 登录按钮，保留“浏览器授权”入口。外置浏览器使用自身网络与登录会话。文件哈希、签名和自动检查用于确认安装包完整性，不代表真人登录、本人验证、同意授权及注册码绑定已完成；本页不声明内置授权问题已经修复。
+
+## 历史版本校验
+
+<details>
+<summary>0.32.198（2026-11-28）</summary>
 
 发布日期：2026-11-28
 
@@ -56,51 +146,7 @@
 
 - IPTV 第三方许可：本版本同时提供 [RTMP 对应源码](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.198/corresponding-source-20261125.tar.gz) 与 [SHA-256 校验文件](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.198/corresponding-source-20261125.tar.gz.sha256)，包含 LGPL 组件的本地修补、完整许可和重建替换说明。
 
-本页记录对应 0.32.198。核验其他版本时，请使用该版本的大小、哈希和证书指纹。
-
-## Windows PowerShell
-
-```powershell
-
-Get-FileHash -LiteralPath '.\LINUXDO_XIAOZHUSHOU-v0.32.198.apk' -Algorithm SHA256
-
-```
-
-大小必须为 `104336455` 字节，SHA-256 必须完全一致。
-
-## Linux / macOS
-
-```bash
-
-sha256sum LINUXDO_XIAOZHUSHOU-v0.32.198.apk
-
-# 或
-
-shasum -a 256 LINUXDO_XIAOZHUSHOU-v0.32.198.apk
-
-```
-
-## 安装前检查
-
-以下任意一项不匹配，都不要安装：
-
-- 地址不是 `github.com/aweijll/LINUXDO_XIAOZHUSHOU`；
-
-- 文件名、版本号或大小不对；
-
-- SHA-256 不一致；
-
-- 签名证书不是本页记录的官方证书；
-
-- APK 来自聊天群、网盘、私聊链接或不明镜像。
-
-更新时直接覆盖安装，不要先卸载。卸载会删除 APP 私有数据。
-
-## 授权验收范围
-
-自 0.32.179 起隐藏内置 LinuxDo 登录按钮，保留“浏览器授权”入口。外置浏览器使用自身网络与登录会话。文件哈希、签名和自动检查用于确认安装包完整性，不代表真人登录、本人验证、同意授权及注册码绑定已完成；本页不声明内置授权问题已经修复。
-
-## 历史版本校验
+</details>
 
 <details>
 <summary>0.32.197（2026-11-26）</summary>
