@@ -10,7 +10,92 @@
 
 当前仓库只提供官方 APK、文档和版本记录，不在 Git 历史中提交 APK 源文件。
 
-## 当前版本：0.32.201
+## 当前版本：0.32.202
+
+发布日期：2026-12-07
+
+本次更新：
+
+1. 修复未退出账号就清除数据或卸载后无法重新登录的问题：同一 LinuxDO 账号重新授权并输入原注册码，可恢复当前安装的绑定，旧安装的激活令牌随之失效。
+2. 修复 SSH 文件复制覆盖自身及复制失败损坏原目标的问题，改为完整复制后替换；大文件使用分块传输，并完善双远程面板复制与失败提示。
+3. 修复 APP 进程被回收后 WebDAV 定时备份可能静默跳过的问题，补充后台授权恢复、失败重试与跳过原因记录。
+4. 修复论坛退出编辑时最新草稿可能未上传的问题，完善快速重开、连续关闭和切换账号时的草稿保护。
+5. 修复网关将上游接口的 401 错误计入本地密钥失败、误封正常客户端的问题。
+6. 保留同一版本切换下载线路时的断点进度，修复后台修改更新标题或说明后 APP 仍显示旧文案的问题。
+7. 修复后台公益站移入回收站的参数错误及数据库迁移配置缺失，按功能拆分主界面代码，降低后续维护与回归成本。
+
+- 文件：[`LINUXDO_XIAOZHUSHOU-v0.32.202.apk`](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.202/LINUXDO_XIAOZHUSHOU-v0.32.202.apk)
+
+- versionCode：`348`
+
+- 大小：`104,273,671 bytes`（约 `99.44 MiB`）
+
+- APK SHA-256：`3ec950b60ed33f7733e2326a6819ace546698a9b290614adc605fb5fa7546fe5`
+
+- 签名方案：V2＋V3 验签通过，沿用原证书
+
+- 签名证书 SHA-256：`0719efd57fa6103351bbf645ee57d685be0fd7f4265d17f0ee608c3e1c12f07d`
+
+- 包名：`com.jxbp.aihub`
+
+- 架构：仅 `arm64-v8a`，32 个原生库通过 16 KiB 对齐检查
+
+- 系统要求：Android 8.0（API 26）及以上
+
+- Android 单元测试：3790 项，失败 0、错误 0、跳过 0；Lint 错误 0、致命错误 0、警告 382、提示 24。
+
+- 验证边界：此处仅列本版本自动化检查与安装包证据；重装后的真实 LinuxDO 授权、手机后台定时备份、远程 SSH 文件复制和设备运行效果仍由使用者实测。
+
+- IPTV 第三方许可：[corresponding-source-20261125.tar.gz](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.200/corresponding-source-20261125.tar.gz)、[corresponding-source-20261125.tar.gz.sha256](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.200/corresponding-source-20261125.tar.gz.sha256)。
+
+本页记录对应 0.32.202。核验其他版本时，请使用该版本的大小、哈希和证书指纹。
+
+## Windows PowerShell
+
+```powershell
+
+Get-FileHash -LiteralPath '.\LINUXDO_XIAOZHUSHOU-v0.32.202.apk' -Algorithm SHA256
+
+```
+
+大小必须为 `104273671` 字节，SHA-256 必须完全一致。
+
+## Linux / macOS
+
+```bash
+
+sha256sum LINUXDO_XIAOZHUSHOU-v0.32.202.apk
+
+# 或
+
+shasum -a 256 LINUXDO_XIAOZHUSHOU-v0.32.202.apk
+
+```
+
+## 安装前检查
+
+以下任意一项不匹配，都不要安装：
+
+- 地址不是 `github.com/aweijll/LINUXDO_XIAOZHUSHOU`；
+
+- 文件名、版本号或大小不对；
+
+- SHA-256 不一致；
+
+- 签名证书不是本页记录的官方证书；
+
+- APK 来自聊天群、网盘、私聊链接或不明镜像。
+
+更新时直接覆盖安装，不要先卸载。卸载会删除 APP 私有数据。
+
+## 授权验收范围
+
+自 0.32.179 起隐藏内置 LinuxDo 登录按钮，保留“浏览器授权”入口。外置浏览器使用自身网络与登录会话。文件哈希、签名和自动检查用于确认安装包完整性，不代表真人登录、本人验证、同意授权及注册码绑定已完成；本页不声明内置授权问题已经修复。
+
+## 历史版本校验
+
+<details>
+<summary>0.32.201（2026-12-06）</summary>
 
 发布日期：2026-12-06
 
@@ -48,51 +133,7 @@
 
 - IPTV 第三方许可：[corresponding-source-20261125.tar.gz](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.200/corresponding-source-20261125.tar.gz)、[corresponding-source-20261125.tar.gz.sha256](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.200/corresponding-source-20261125.tar.gz.sha256)。
 
-本页记录对应 0.32.201。核验其他版本时，请使用该版本的大小、哈希和证书指纹。
-
-## Windows PowerShell
-
-```powershell
-
-Get-FileHash -LiteralPath '.\LINUXDO_XIAOZHUSHOU-v0.32.201.apk' -Algorithm SHA256
-
-```
-
-大小必须为 `104259161` 字节，SHA-256 必须完全一致。
-
-## Linux / macOS
-
-```bash
-
-sha256sum LINUXDO_XIAOZHUSHOU-v0.32.201.apk
-
-# 或
-
-shasum -a 256 LINUXDO_XIAOZHUSHOU-v0.32.201.apk
-
-```
-
-## 安装前检查
-
-以下任意一项不匹配，都不要安装：
-
-- 地址不是 `github.com/aweijll/LINUXDO_XIAOZHUSHOU`；
-
-- 文件名、版本号或大小不对；
-
-- SHA-256 不一致；
-
-- 签名证书不是本页记录的官方证书；
-
-- APK 来自聊天群、网盘、私聊链接或不明镜像。
-
-更新时直接覆盖安装，不要先卸载。卸载会删除 APP 私有数据。
-
-## 授权验收范围
-
-自 0.32.179 起隐藏内置 LinuxDo 登录按钮，保留“浏览器授权”入口。外置浏览器使用自身网络与登录会话。文件哈希、签名和自动检查用于确认安装包完整性，不代表真人登录、本人验证、同意授权及注册码绑定已完成；本页不声明内置授权问题已经修复。
-
-## 历史版本校验
+</details>
 
 <details>
 <summary>0.32.200（2026-11-30）</summary>
