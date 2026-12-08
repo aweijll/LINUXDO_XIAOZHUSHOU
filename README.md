@@ -2,15 +2,22 @@
 
 Android 上的多站点管理工具。把中转站账号、签到、余额、模型、令牌、聊天、本地网关、SSH、LINUX.DO 和短剧放进一个 APP 里。
 
-最新版 **0.32.203**（2026-12-08，versionCode 349），Android 8.0 及以上，只支持 ARM64，安装包约 99.46 MiB。
+最新版 **0.32.204**（2026-12-08，versionCode 350），Android 8.0 及以上，只支持 ARM64，安装包约 99.46 MiB。
 
-- [下载 APK](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.203/LINUXDO_XIAOZHUSHOU-v0.32.203.apk)
+- [下载 APK](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.204/LINUXDO_XIAOZHUSHOU-v0.32.204.apk)
 - [查看最新版本](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/latest)
 - [校验下载](docs/VERIFY_DOWNLOAD.md)
 
 旧版可以直接覆盖安装，别先卸载。换机或重装前记得备份。没有 ARM32、x86 或 x86_64 的包。
 
 ## 这次更新
+
+1.修复资源浏览器允许麦克风后仍提示不可用的问题。
+2.完善资源浏览器麦克风与摄像头的授权校验。
+
+## 之前几版
+
+**0.32.203**（2026-12-08）
 
 1. 提升大肥鱼联网搜索的可用性；搜索异常、超时或没有可用结果时，自动尝试备用来源，并在恢复后重新启用优先来源。
 2. 取消联网聊天中反复出现的模型连接弹窗，改用聊天内进度提示，保留停止操作和必要的外部工具授权。
@@ -19,8 +26,6 @@ Android 上的多站点管理工具。把中转站账号、签到、余额、模
 5. 修复论坛切换账号时旧草稿和旧用户名查询结果可能影响新账号的问题，保留原账号的本机恢复草稿。
 6. 修复 MCP 连接关闭期间的会话竞态，避免已完成的工具请求因连接正常关闭而被误判为失败。
 7. 改善网页正文识别，过滤明确的加载空壳，补读页面内嵌且显式公开的文章数据；此功能不执行网页 JavaScript，仍不支持通用动态渲染。
-
-## 之前几版
 
 **0.32.202**（2026-12-07）
 
