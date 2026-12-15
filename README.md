@@ -2,9 +2,9 @@
 
 Android 上的多站点管理工具。把中转站账号、签到、余额、模型、令牌、聊天、本地网关、SSH、LINUX.DO 和短剧放进一个 APP 里。
 
-最新版 **0.32.205**（2026-12-09，versionCode 351），Android 8.0 及以上，只支持 ARM64，安装包约 99.48 MiB。
+最新版 **0.32.206**（2026-12-15，versionCode 352），Android 8.0 及以上，只支持 ARM64，安装包约 99.49 MiB。
 
-- [下载 APK](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.205/LINUXDO_XIAOZHUSHOU-v0.32.205.apk)
+- [下载 APK](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/download/v0.32.206/LINUXDO_XIAOZHUSHOU-v0.32.206.apk)
 - [查看最新版本](https://github.com/aweijll/LINUXDO_XIAOZHUSHOU/releases/latest)
 - [校验下载](docs/VERIFY_DOWNLOAD.md)
 
@@ -12,13 +12,20 @@ Android 上的多站点管理工具。把中转站账号、签到、余额、模
 
 ## 这次更新
 
+1.修复开启 VPN 后误报离线的问题。已激活设备切换网络时，复核期间保持本地网关运行。
+2.优先使用选中的可信鉴权线路。连接失败时可自动切换，服务限流或拒绝业务请求时不换线重试。
+3.线路测速改用真实接口，分别显示鉴权服务和普通服务的测速结果。
+4.按错误类型提示网络问题，便于区分设备离线、连接超时和服务异常。
+
+## 之前几版
+
+**0.32.205**（2026-12-09）
+
 1.修复点击手机通知只打开 APP 首页的问题，论坛帖子与聊天消息可进入对应内容。
 2.网关、模型候场、短剧下载、SSH 终端及视频中转通知进入对应页面。
 3.修复多条通知目标相互覆盖，并完善冷启动、页面未就绪时的通知跳转。
 4.优化论坛自动验证与请求恢复，减少无须手动操作的验证弹窗。
 5.降低论坛后台刷新与草稿同步频率，修复发送失败时草稿保护及重复提交问题。
-
-## 之前几版
 
 **0.32.204**（2026-12-08）
 
